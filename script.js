@@ -1,5 +1,5 @@
-// Cole o link do seu repositório entre as aspas.
-const linkRepositorio = "https://github.com/PaolaLima0048/portfolio-paola"";
+
+const linkRepositorio = "https://github.com/PaolaLima0048/portfolio-paola.git";
 
 if (linkRepositorio) {
     document.querySelectorAll("[data-repositorio]").forEach(function (link) {
